@@ -1,0 +1,33 @@
+{
+  "name": "zamesin-pm-marketplace",
+  "owner": {
+    "name": "Эйч",
+    "url": "https://h.careers"
+  },
+  "metadata": {
+    "description": "Marketplace с плагином zamesin-pm — продакт-менеджмент по методологии Ивана Замесина",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "zamesin-pm",
+      "source": "./",
+      "description": "Продакт-менеджмент по методологии Ивана Замесина: 12 скиллов AJTBD, субагент pm-zamesin, 10 команд (/zamesin-*), 7 авторских промпт-шаблонов.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Эйч",
+        "url": "https://h.careers"
+      },
+      "category": "product-management",
+      "tags": [
+        "jtbd",
+        "ajtbd",
+        "zamesin",
+        "pmf",
+        "segmentation",
+        "russian",
+        "product-strategy"
+      ]
+    }
+  ]
+}

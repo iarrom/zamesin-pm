@@ -1,0 +1,19 @@
+{
+  "name": "zamesin-pm",
+  "version": "0.1.0",
+  "description": "Продакт-менеджмент по методологии Ивана Замесина (Advanced JTBD, поиск PMF, развитие продукта). 12 скиллов + субагент pm-zamesin + 3 команды.",
+  "author": {
+    "name": "Эйч",
+    "url": "https://h.careers"
+  },
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "jtbd",
+    "ajtbd",
+    "zamesin",
+    "pmf",
+    "segmentation",
+    "russian"
+  ]
+}
